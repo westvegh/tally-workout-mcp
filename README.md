@@ -48,7 +48,7 @@ Each link has the full steps.
 
 ## Tools
 
-24 tools: 12 read, 12 write.
+25 tools: 12 read, 13 write.
 
 | Tool | Type | What it does |
 |------|------|--------------|
@@ -71,6 +71,7 @@ Each link has the full steps.
 | `skip_planned_workout` | write | Marks a planned day as skipped, or restores it. Only the status changes. |
 | `delete_planned_workout` | write | Removes a planned day and returns it, so you can undo. |
 | `update_reminders` | write | Turns training-day reminders on or off, or changes their time. |
+| `update_max` | write | Updates a lifter's max and recalculates weights for future planned sets that use it. Returns the changed dates with old and new weights. |
 | `log_workout` | write | Logs a finished workout to the user's history. Full access. |
 | `update_workout` | write | Changes one finished workout at its current version: fields, exercises or sets. Full access. |
 | `delete_workout` | write | Deletes one finished workout at its current version. Full access. |
