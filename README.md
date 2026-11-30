@@ -1,8 +1,10 @@
 # Tally Workout MCP server
 
+[![westvegh/tally-workout-mcp MCP server](https://glama.ai/mcp/servers/westvegh/tally-workout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/westvegh/tally-workout-mcp)
+
 Docs for the remote [Model Context Protocol](https://modelcontextprotocol.io) server of
 [Tally Workout](https://tallyworkout.app), a strength-training log with a mobile app. Your
-AI agent reads your training history and plans workouts in the Tally app. You log every set
+AI agent reads your training history and plans workouts in the Tally Workout app. You log every set
 at the gym. Next week, the agent plans from what you actually lifted. When you ask, the
 agent can also log, change or delete a finished workout, and you can undo each change for
 7 days.
@@ -11,7 +13,7 @@ It works with Claude, Claude Code, Codex, ChatGPT, Muse, Hark, Perplexity, Dots 
 MCP client that supports OAuth 2.1 or a bearer token.
 
 > This repo holds the public docs. The server is first-party and closed source. It runs
-> as part of the Tally backend.
+> as part of the Tally Workout backend.
 
 ## Endpoint
 
@@ -22,7 +24,7 @@ https://mcp.tallyworkout.app/api/mcp
 - **Transport:** Streamable HTTP. No SSE-only mode.
 - **Auth, option 1:** OAuth 2.1, authorization code + PKCE (S256), public client, dynamic
   client registration (RFC 7591). Scope: `workouts`.
-- **Auth, option 2:** an API key, for clients without OAuth. Create it in the Tally app
+- **Auth, option 2:** an API key, for clients without OAuth. Create it in the Tally Workout app
   under Settings → API keys. Send it as `Authorization: Bearer tally_ct_…`. A key is
   Read only, Read and plan, or Full access. Only a Full access key or an OAuth connection
   can change finished workouts. Keys do not expire. Revoke a key in the app.
@@ -85,7 +87,7 @@ Each link has the full steps.
   `update_workout` and `delete_workout` need the workout's `version` from `get_workout` as
   `expectedVersion`. Each change keeps the earlier content for 7 days: `get_workout_versions`
   lists it and `restore_workout` brings it back. All except `restore_workout` need a phone
-  on the current Tally app.
+  on the current Tally Workout app.
 - **Some days are protected.** A day the user built in the app, or edited, is protected.
   The plan, update, move and delete tools skip it unless the user asks for an override.
 - **Edits check the version.** If a day or a finished workout changed after the agent
@@ -93,7 +95,7 @@ Each link has the full steps.
 - **Cues and demo videos have their own fields.** Each planned exercise has an optional
   `note` (a short coaching cue, plain text, up to 300 characters) and an optional `demoUrl`
   (an http or https link to a video of that exact exercise, usually one the user shared).
-  The Tally app shows the note under the exercise name and the link as the
+  The Tally Workout app shows the note under the exercise name and the link as the
   **Watch your custom video** button. Keep the exercise name plain.
 - **Each user sees only their own data.** OAuth tokens and API keys are scoped to one
   account. The user can revoke them at any time.
