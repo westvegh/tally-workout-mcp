@@ -46,6 +46,7 @@ Each link has the full steps.
 | Hark | API key | [Steps](https://tallyworkout.app/connect/hark) |
 | Perplexity | API key | [Steps](https://tallyworkout.app/connect/perplexity) |
 | Dots | API key | Not tested yet. [Steps](https://tallyworkout.app/connect/dots) |
+| Hermes Agent | API key | Plugin package in [`hermes/`](hermes/README.md). |
 | Any MCP client | OAuth or API key | [Steps](https://tallyworkout.app/connect/other) |
 
 ## Tools

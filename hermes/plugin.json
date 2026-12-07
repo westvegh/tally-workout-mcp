@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tally-workout",
+  "version": "1.0.0",
+  "description": "Read logged sets and planned days, and plan, move, or update strength workouts in Tally Workout.",
+  "author": {
+    "name": "Vegh Labs LLC",
+    "email": "support@tallyworkout.app",
+    "url": "https://tallyworkout.app"
+  },
+  "homepage": "https://tallyworkout.app/connect/mcp?utm_source=hermes&utm_medium=mcp-directory",
+  "repository": "https://github.com/westvegh/tally-workout-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "workout",
+    "strength training",
+    "gym log",
+    "fitness"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "tally-workout": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
