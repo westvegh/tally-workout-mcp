@@ -33,7 +33,7 @@ https://mcp.tallyworkout.app/api/mcp
 
 ## Setup by agent
 
-You need the [Tally mobile app](https://tallyworkout.app) and a Tally account.
+You need the [Tally Workout mobile app](https://tallyworkout.app) and a Tally Workout account.
 Each link has the full steps.
 
 | Agent | Auth | Steps |
@@ -60,12 +60,12 @@ Each link has the full steps.
 | `get_workout` | read | Returns one logged workout by its id, set by set. |
 | `get_exercise_progress` | read | Returns progress for up to 10 exercises over the last 365 days, with top sets and estimated 1RM. |
 | `get_planned_workout` | read | Returns one planned day in full, with its version. |
-| `search_exercises` | read | Matches exercise names to the user's recent exercises and the Tally library. |
+| `search_exercises` | read | Matches exercise names to the user's recent exercises and the Tally Workout library. |
 | `get_exercise` | read | Returns one exercise by its id: muscles, equipment and instructions, or the user's custom exercise. |
 | `get_training_summary` | read | Returns weekly totals for up to 12 weeks: workouts, sets, volume, time, volume by muscle, and missed or skipped plans. |
 | `get_saved_workouts` | read | Returns the user's saved and favorite workout templates. |
 | `get_workout_versions` | read | Lists the restorable versions of one finished workout, also a deleted one. |
-| `get_programs` | read | Returns the training programs on Tally's shelf, with level, days a week and equipment. |
+| `get_programs` | read | Returns the training programs on Tally Workout's shelf, with level, days a week and equipment. |
 | `get_program` | read | Returns one program: its notes and its weeks. |
 | `plan_workout_day` | write | Creates or replaces one planned day. |
 | `plan_workout_range` | write | Creates or replaces up to 31 planned days in one call. |
@@ -79,7 +79,7 @@ Each link has the full steps.
 | `update_workout` | write | Changes one finished workout at its current version: fields, exercises or sets. Full access. |
 | `delete_workout` | write | Deletes one finished workout at its current version. Full access. |
 | `restore_workout` | write | Makes an earlier version of a finished workout current again, within 7 days, also after a delete. Full access. |
-| `send_feedback` | write | Sends a message from the user to the Tally team. Limit: 5 messages a day. |
+| `send_feedback` | write | Sends a message from the user to the Tally Workout team. Limit: 5 messages a day. |
 
 ## Rules
 
